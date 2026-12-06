@@ -1,0 +1,5 @@
+# Abstract
+For this project I seeked to predict how many bikes get rented every hour in Washington, D.C.’s Capital Bikeshare system. I used the hourly file from UCI Bike Sharing dataset for 2011-2012 which has over 17000 rows. Before training, I dropped four columns in total: Instant, as it is just a row counter; dteday, which repeats info that’s already in other columns; casual and registered, since those two add up to cnt and would spoil the answer for the model. Afterwards, I ran PyCaret to compare 24 regression models with 5-fold cross validation method. XGBoost had the best results, with a CV R2 of 0.943, and on the holdout set it performed slightly better, with an R2 of 0.950, an RMSE of 40.9 and an MAE of 26.2 bikes per hour. The most important features were the hour, whether it was a working day, the year, and the temperature. These features were expected to have a large influence on the outcomes, as they directly affect demand for bikes.
+
+# Youtube Demo
+https://youtu.be/FYwVzn0sP9A
